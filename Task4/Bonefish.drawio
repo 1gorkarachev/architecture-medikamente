@@ -1,0 +1,79 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="Страница — 1" id="KvrCPHCeDU6iYMmubiYC">
+    <mxGraphModel dx="2252" dy="746" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-1" value="" style="endArrow=none;html=1;rounded=0;" parent="1" target="9R3w1f-sDDqsizMbuZsy-2" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-360" y="400" as="sourcePoint" />
+            <mxPoint x="640" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-2" value="" style="triangle;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="640" y="360" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-4" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="400" as="sourcePoint" />
+            <mxPoint x="80" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-5" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="80" y="520" as="sourcePoint" />
+            <mxPoint x="160" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-6" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="480" y="520" as="sourcePoint" />
+            <mxPoint x="560" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-7" value="&lt;div style=&quot;color: #cccccc;background-color: #242424;font-family: &#39;JetBrains Mono&#39;, Menlo, Monaco, &#39;Courier New&#39;, monospace;font-weight: 400;font-size: 14px;line-height: 21px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Недостаток знаний DevOps&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Отсутствие опыта в микросервисах&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Сопротивление изменениям&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Нехватка инженеров по тестированию&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-200" y="300" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-8" value="&lt;div style=&quot;color: #cccccc;background-color: #242424;font-family: &#39;JetBrains Mono&#39;, Menlo, Monaco, &#39;Courier New&#39;, monospace;font-weight: 400;font-size: 14px;line-height: 21px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Персонал&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="250" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-9" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="560" y="400" as="sourcePoint" />
+            <mxPoint x="480" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-11" value="&lt;div style=&quot;color: #cccccc;background-color: #242424;font-family: &#39;JetBrains Mono&#39;, Menlo, Monaco, &#39;Courier New&#39;, monospace;font-weight: 400;font-size: 14px;line-height: 21px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Программное обеспечение&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="380" y="250" width="230" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-12" value="&lt;div style=&quot;color: #cccccc;background-color: #242424;font-family: &#39;JetBrains Mono&#39;, Menlo, Monaco, &#39;Courier New&#39;, monospace;font-weight: 400;font-size: 14px;line-height: 21px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Старые версии библиотек&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Отсутствие контейнеризации&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Слабая автоматизация CI/CD&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Отсутствие тестового окружения&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="240" y="300" width="290" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-13" value="&lt;div style=&quot;color: #cccccc;background-color: #242424;font-family: &#39;JetBrains Mono&#39;, Menlo, Monaco, &#39;Courier New&#39;, monospace;font-weight: 400;font-size: 14px;line-height: 21px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Инфраструктура&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="414" y="520" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-14" value="&lt;div style=&quot;color: #cccccc;background-color: #242424;font-family: &#39;JetBrains Mono&#39;, Menlo, Monaco, &#39;Courier New&#39;, monospace;font-weight: 400;font-size: 14px;line-height: 21px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Слабое серверное оборудование&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Отсутствие балансировки нагрузки&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Устаревшие каналы связи&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Нехватка дискового пространства&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="210" y="410" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-15" value="&lt;div style=&quot;color: #cccccc;background-color: #242424;font-family: &#39;JetBrains Mono&#39;, Menlo, Monaco, &#39;Courier New&#39;, monospace;font-weight: 400;font-size: 14px;line-height: 21px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Процессы&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="520" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-16" value="&lt;div style=&quot;color: #cccccc;background-color: #242424;font-family: &#39;JetBrains Mono&#39;, Menlo, Monaco, &#39;Courier New&#39;, monospace;font-weight: 400;font-size: 14px;line-height: 21px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Отсутствие документации&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Долгие циклы релизов&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Нет управления конфигурациями&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Нет централизованного мониторинга&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-195" y="410" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-17" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-280" y="400" as="sourcePoint" />
+            <mxPoint x="-360" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-18" value="&lt;div style=&quot;color: #cccccc;background-color: #242424;font-family: &#39;JetBrains Mono&#39;, Menlo, Monaco, &#39;Courier New&#39;, monospace;font-weight: 400;font-size: 14px;line-height: 21px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Интеграция&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-400" y="250" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="9R3w1f-sDDqsizMbuZsy-19" value="&lt;div style=&quot;color: #cccccc;background-color: #242424;font-family: &#39;JetBrains Mono&#39;, Menlo, Monaco, &#39;Courier New&#39;, monospace;font-weight: 400;font-size: 14px;line-height: 21px;white-space: pre;&quot;&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Разные форматы данных&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Отсутствие API&lt;/span&gt;&lt;span style=&quot;color: #cc8242;&quot;&gt;-&lt;/span&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;шлюзов&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Слабая обработка ошибок&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #cccccc;&quot;&gt;Зависимость от устаревших внешних систем&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-690" y="300" width="370" height="110" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
