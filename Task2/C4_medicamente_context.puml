@@ -1,0 +1,48 @@
+@startuml Диаграмма контекста
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+
+title Диаграмма контекста — Медикамент + Privacy by Design
+
+AddElementTag("new", $borderColor="red", $fontColor="red")
+
+Person(admin, "Administrator", "Сотрудник регистратуры")
+Person(doctor, "Doctor", "Специалист-медик")
+Person(lab, "Laboratory", "Медицинская лаборатория")
+Person(bookkeeper, "Bookkeeper", "Бухгалтер")
+Person(warehouse, "Warehouse keeper", "Сотрудник склада")
+Person(patient, "Patient", "Пациент")
+Person(cashier, "Cashier", "Кассир")
+
+System_Boundary(medicamente, "МЕДИКАМЕНТЕ") {
+    System(journal, "Journal-Doctor FIO", "Excel файл с заключениями врача")
+    System(patients, "Patients", "Excel файл со списком пациентов")
+    System(datafile, "Data file", "Файлы в различных форматах")
+    System(registry, "RegistryByDate", "Реестр анализов по датам")
+    System(onedc, "1С Бухгалтерия предприятия", "Бухгалтерский учет")
+    System(onesc, "1С Торговля и склад", "Складской учет")
+    System(mail, "Exchange Mail Server", "Почтовый сервер")
+    System(kkm, "ККМ", "Кассовая система")
+}
+
+System_Ext(consent, "Consent Management Service", "Управление согласием пациентов", $tags="new")
+System_Ext(token, "Data Tokenization & Encryption", "Токенизация и шифрование данных", $tags="new")
+System_Ext(dlp, "DLP Scanner", "Проверка файлов на конфиденциальность", $tags="new")
+System_Ext(audit, "Audit & SIEM", "Мониторинг и аудит событий безопасности", $tags="new")
+System_Ext(analytics, "Anonymized Analytics Layer", "Обезличенная аналитика данных", $tags="new")
+
+Rel(admin, journal, "Регистрирует пациентов и записи")
+Rel(admin, patients, "Вносит список пациентов")
+Rel(doctor, journal, "Вносит заключения")
+Rel(lab, registry, "Передает результаты анализов")
+Rel(bookkeeper, onedc, "Ведет бухгалтерский учет")
+Rel(warehouse, onesc, "Учет склада")
+Rel(cashier, kkm, "Проводит оплату услуг")
+Rel(patient, cashier, "Оплачивает услуги")
+
+Rel(journal, consent, "Запрашивает согласие")
+Rel(patients, token, "Передает для токенизации")
+Rel(datafile, dlp, "Проверка на конфиденциальность")
+Rel(medicamente, audit, "Отправка событий безопасности")
+Rel(analytics, medicamente, "Получает обезличенные данные для анализа")
+
+@enduml
